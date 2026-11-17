@@ -17,7 +17,7 @@ Dedicated and driven Informatics Engineering student currently in my 5th semeste
 
 - 📫 How to reach me **dapinmail@gmail.com**
 
-- ⚡ Fun fact **i love making app**
+- ⚡ Fun fact **i play ball**
 
 ### Socials
 <p align="left">
