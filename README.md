@@ -40,6 +40,26 @@ Informatics Engineering student currently in my 5th semester, focusing on **Back
 
 ## Tech Stack
 
+### ⚙️ Backend & Systems Development
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=go,rust,py,nodejs,kafka" alt="Backend & Systems Development" height="35"/>
+</p>
+
+### 🗄️ Database
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,redis,sqlite,firebase" alt="Database" height="35"/>
+</p>
+
+### 🛠️ Infrastructure & DevOps
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=linux,bash,docker,kubernetes,nginx,git,githubactions,postman,figma" alt="Infrastructure & DevOps" height="35"/>
+</p>
+
+### 🧮 DSA (Data Structures & Algorithms)
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=go,rust,py" alt="DSA" height="35"/>
+</p>
+
 ### 🌐 Web Development
 <p align="left">
   <img src="https://skillicons.dev/icons?i=ts,nextjs,php" alt="Web Development" height="35"/>
@@ -48,26 +68,6 @@ Informatics Engineering student currently in my 5th semester, focusing on **Back
 ### 📱 Mobile Development
 <p align="left">
   <img src="https://skillicons.dev/icons?i=flutter,dart" alt="Mobile Development" height="35"/>
-</p>
-
-### ⚙️ Backend Development
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=py,go" alt="Backend Development" height="35"/>
-</p>
-
-### 🧮 DSA (Data Structures & Algorithms)
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=py,go" alt="DSA" height="35"/>
-</p>
-
-### 🗄️ Database
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,firebase,redis" alt="Database" height="35"/>
-</p>
-
-### 🛠️ Tools & DevOps
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=linux,git,docker,postman,figma" alt="Tools & DevOps" height="35"/>
 </p>
 
 
